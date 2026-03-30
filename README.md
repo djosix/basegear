@@ -4,11 +4,13 @@ A lightweight Alpine Linux base image bundling essential CLI tools for CI/CD pip
 
 ## Included Packages
 
+- `bash`
 - `openssh-client`
 - `git`
 - `openssl`
 - `curl`
 - `jq`
+- `yq`
 - `zip`
 - `tzdata`
 - `python3`
